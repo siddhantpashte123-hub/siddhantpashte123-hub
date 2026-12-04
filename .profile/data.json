@@ -1,5 +1,5 @@
 {
- "key": "eccc468f",
+ "key": "850c146e",
  "stars": 4,
  "contributions": 473,
  "repos": 19,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
